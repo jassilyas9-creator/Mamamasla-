@@ -1,2 +1,0 @@
-# Mamamasla-
-Uma spices 
